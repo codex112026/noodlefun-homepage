@@ -11,18 +11,6 @@
       "vegetarian": false,
       "validFrom": "2026-12-10",
       "validTo": "2026-12-20"
-    },
-    {
-      "id": "c49f8130-9718-4d09-9c19-b7f758d8f833",
-      "name": "Wok Ente",
-      "description": "",
-      "price": 11.6,
-      "allergens": "AFNR",
-      "noAllergens": false,
-      "spicy": 0,
-      "vegetarian": false,
-      "validFrom": "2026-12-10",
-      "validTo": "2026-12-20"
     }
   ]
 }
