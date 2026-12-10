@@ -1,0 +1,1160 @@
+{
+  "currency": "EUR",
+  "allergen_legend": {
+    "A": "glutenhaltiges Getreide",
+    "B": "Krebstiere",
+    "C": "Ei",
+    "D": "Fisch",
+    "E": "Erdnuss",
+    "F": "Soja",
+    "G": "Milch oder Laktose",
+    "H": "Schalenfrüchte",
+    "L": "Sellerie",
+    "M": "Senf",
+    "N": "Sesam",
+    "O": "Sulfite",
+    "P": "Lupinen",
+    "R": "Weichtiere"
+  },
+  "categories": [
+    {
+      "id": "reis-nudelbox",
+      "title": "Reis / Nudelbox",
+      "note": "Wahlweise mit Reis, Nudeln oder Eierreis.",
+      "items": [
+        {
+          "id": "_RN1",
+          "name": "Mit Gemüse",
+          "allergens": "ACFR",
+          "spicy": 0,
+          "vegetarian": false,
+          "options": [
+            {
+              "label": "Reis",
+              "price": 4.5
+            },
+            {
+              "label": "Nudeln",
+              "price": 4.5
+            },
+            {
+              "label": "Eierreis",
+              "price": 5.5
+            }
+          ],
+          "available": true
+        },
+        {
+          "id": "_RN2",
+          "name": "Mit Tofu",
+          "allergens": "ACFR",
+          "spicy": 0,
+          "vegetarian": false,
+          "options": [
+            {
+              "label": "Reis",
+              "price": 6.5
+            },
+            {
+              "label": "Nudeln",
+              "price": 6.5
+            },
+            {
+              "label": "Eierreis",
+              "price": 7.5
+            }
+          ],
+          "available": true
+        },
+        {
+          "id": "_RN3",
+          "name": "Mit gegrilltem Huhn",
+          "allergens": "ACFR",
+          "spicy": 0,
+          "vegetarian": false,
+          "options": [
+            {
+              "label": "Reis",
+              "price": 6.5
+            },
+            {
+              "label": "Nudeln",
+              "price": 6.5
+            },
+            {
+              "label": "Eierreis",
+              "price": 7.5
+            }
+          ],
+          "available": true
+        },
+        {
+          "id": "_RN4",
+          "name": "Mit knusprigem Huhn",
+          "allergens": "ACFR",
+          "spicy": 0,
+          "vegetarian": false,
+          "options": [
+            {
+              "label": "Reis",
+              "price": 6.5
+            },
+            {
+              "label": "Nudeln",
+              "price": 6.5
+            },
+            {
+              "label": "Eierreis",
+              "price": 7.5
+            }
+          ],
+          "available": true
+        },
+        {
+          "id": "_RN5",
+          "name": "Mit knuspriger Ente",
+          "allergens": "ACFR",
+          "spicy": 0,
+          "vegetarian": false,
+          "options": [
+            {
+              "label": "Reis",
+              "price": 7.5
+            },
+            {
+              "label": "Nudeln",
+              "price": 7.5
+            },
+            {
+              "label": "Eierreis",
+              "price": 8.5
+            }
+          ],
+          "available": true
+        },
+        {
+          "id": "_RN6",
+          "name": "Mit Garnelen",
+          "allergens": "ABCFR",
+          "spicy": 0,
+          "vegetarian": false,
+          "options": [
+            {
+              "label": "Reis",
+              "price": 7.5
+            },
+            {
+              "label": "Nudeln",
+              "price": 7.5
+            },
+            {
+              "label": "Eierreis",
+              "price": 8.5
+            }
+          ],
+          "available": true
+        },
+        {
+          "id": "_RN7",
+          "name": "Mit Rindfleisch",
+          "allergens": "ACFR",
+          "spicy": 0,
+          "vegetarian": false,
+          "options": [
+            {
+              "label": "Reis",
+              "price": 7.5
+            },
+            {
+              "label": "Nudeln",
+              "price": 7.5
+            },
+            {
+              "label": "Eierreis",
+              "price": 8.5
+            }
+          ],
+          "available": true
+        },
+        {
+          "id": "_RN8",
+          "name": "Mit Lachs",
+          "allergens": "ACDFR",
+          "spicy": 0,
+          "vegetarian": false,
+          "options": [
+            {
+              "label": "Reis",
+              "price": 7.5
+            },
+            {
+              "label": "Nudeln",
+              "price": 7.5
+            },
+            {
+              "label": "Eierreis",
+              "price": 8.5
+            }
+          ],
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "vorspeise",
+      "title": "Vorspeise",
+      "note": "",
+      "items": [
+        {
+          "id": "V1",
+          "name": "Mini Frühlingsrolle",
+          "allergens": "AN",
+          "spicy": 0,
+          "vegetarian": true,
+          "unit": "6 Stk.",
+          "price": 3.5,
+          "available": true
+        },
+        {
+          "id": "V2",
+          "name": "Gebackene Gyoza",
+          "allergens": "AFN",
+          "spicy": 0,
+          "vegetarian": false,
+          "unit": "6 Stk.",
+          "price": 5.8,
+          "available": true
+        },
+        {
+          "id": "V3",
+          "name": "Tempura Garnelen",
+          "allergens": "AB",
+          "spicy": 0,
+          "vegetarian": false,
+          "unit": "5 Stk.",
+          "price": 5.8,
+          "available": true
+        },
+        {
+          "id": "V4",
+          "name": "Edamame",
+          "allergens": "F",
+          "spicy": 0,
+          "vegetarian": false,
+          "price": 4.8,
+          "available": true
+        },
+        {
+          "id": "V5",
+          "name": "Popcorn Chicken",
+          "allergens": "ACF",
+          "spicy": 0,
+          "vegetarian": false,
+          "price": 5.8,
+          "available": true
+        },
+        {
+          "id": "V6",
+          "name": "Yaki Tori",
+          "allergens": "AF",
+          "spicy": 0,
+          "vegetarian": false,
+          "description": "Gegrillte Hühnerspieße",
+          "unit": "3 Stk.",
+          "price": 5.8,
+          "available": true
+        },
+        {
+          "id": "V7",
+          "name": "Tako Yaki",
+          "allergens": "AFNR",
+          "spicy": 0,
+          "vegetarian": false,
+          "description": "Gegrillte Oktopusbällchen",
+          "unit": "6 Stk.",
+          "price": 6.8,
+          "available": true
+        },
+        {
+          "id": "V8",
+          "name": "Hummerchips",
+          "allergens": "AB",
+          "spicy": 0,
+          "vegetarian": false,
+          "price": 2.9,
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "suppe",
+      "title": "Suppe",
+      "note": "",
+      "items": [
+        {
+          "id": "V15",
+          "name": "Miso Suppe",
+          "allergens": "AFO",
+          "spicy": 0,
+          "vegetarian": false,
+          "price": 3.6,
+          "available": true
+        },
+        {
+          "id": "V16",
+          "name": "Pikante Suppe",
+          "allergens": "ACFN",
+          "spicy": 1,
+          "vegetarian": false,
+          "price": 3.6,
+          "available": true
+        },
+        {
+          "id": "V17",
+          "name": "Tom Yam Suppe",
+          "allergens": "BF",
+          "spicy": 1,
+          "vegetarian": false,
+          "price": 5.5,
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "salat",
+      "title": "Salat",
+      "note": "",
+      "items": [
+        {
+          "id": "V9",
+          "name": "Wakame",
+          "allergens": "N",
+          "spicy": 0,
+          "vegetarian": false,
+          "price": 4.8,
+          "available": true
+        },
+        {
+          "id": "V10",
+          "name": "Pikanter Salat",
+          "allergens": "N",
+          "spicy": 1,
+          "vegetarian": false,
+          "price": 3.9,
+          "available": true
+        },
+        {
+          "id": "V11",
+          "name": "Frischer Gurkensalat",
+          "allergens": "N",
+          "spicy": 0,
+          "vegetarian": false,
+          "price": 3.5,
+          "available": true
+        },
+        {
+          "id": "V12",
+          "name": "Avocado Salat",
+          "allergens": "AN",
+          "spicy": 0,
+          "vegetarian": false,
+          "price": 6.5,
+          "available": true
+        },
+        {
+          "id": "V13",
+          "name": "Mango Salat",
+          "allergens": "A",
+          "spicy": 0,
+          "vegetarian": false,
+          "price": 6.5,
+          "available": true
+        },
+        {
+          "id": "V14",
+          "name": "Grilled Chicken Salat",
+          "allergens": "A",
+          "spicy": 0,
+          "vegetarian": false,
+          "price": 6.5,
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "hauptspeise",
+      "title": "Hauptspeise",
+      "note": "Alle Hauptspeisen inklusive pikantem Salat und Reis.",
+      "items": [
+        {
+          "id": "H1",
+          "name": "Wok Tofu",
+          "allergens": "AFNR",
+          "spicy": 0,
+          "vegetarian": false,
+          "price": 10.5,
+          "available": true
+        },
+        {
+          "id": "H2",
+          "name": "Red Curry Tofu",
+          "allergens": "DF",
+          "spicy": 1,
+          "vegetarian": false,
+          "price": 11.5,
+          "available": true
+        },
+        {
+          "id": "H3",
+          "name": "Wok Chicken",
+          "allergens": "AFNR",
+          "spicy": 0,
+          "vegetarian": false,
+          "price": 11.9,
+          "available": true
+        },
+        {
+          "id": "H4",
+          "name": "Red Curry Chicken",
+          "allergens": "D",
+          "spicy": 1,
+          "vegetarian": false,
+          "price": 12.5,
+          "available": true
+        },
+        {
+          "id": "H5",
+          "name": "Wok Garnelen",
+          "allergens": "ABFNR",
+          "spicy": 0,
+          "vegetarian": false,
+          "price": 13.9,
+          "available": true
+        },
+        {
+          "id": "H6",
+          "name": "Red Curry Garnelen",
+          "allergens": "BD",
+          "spicy": 0,
+          "vegetarian": false,
+          "price": 14.5,
+          "available": true
+        },
+        {
+          "id": "H7",
+          "name": "Korean Chicken",
+          "allergens": "AFNR",
+          "spicy": 1,
+          "vegetarian": false,
+          "price": 12.5,
+          "available": true
+        },
+        {
+          "id": "H8",
+          "name": "Sichuan Chicken",
+          "allergens": "AF",
+          "spicy": 1,
+          "vegetarian": false,
+          "price": 12.5,
+          "available": true
+        },
+        {
+          "id": "H9",
+          "name": "Acht Schätze",
+          "allergens": "AEFNR",
+          "spicy": 1,
+          "vegetarian": false,
+          "price": 13.5,
+          "available": true
+        },
+        {
+          "id": "H10",
+          "name": "Chilli Beef",
+          "allergens": "AFNR",
+          "spicy": 3,
+          "vegetarian": false,
+          "price": 13.5,
+          "available": true
+        },
+        {
+          "id": "H11",
+          "name": "Gan Bian Chicken",
+          "allergens": "AFN",
+          "spicy": 1,
+          "vegetarian": false,
+          "price": 12.9,
+          "available": true
+        },
+        {
+          "id": "H12",
+          "name": "Chilli Chicken",
+          "allergens": "AFN",
+          "spicy": 2,
+          "vegetarian": false,
+          "price": 12.9,
+          "available": true
+        },
+        {
+          "id": "H13",
+          "name": "Wok Lachs",
+          "allergens": "ADFNR",
+          "spicy": 0,
+          "vegetarian": false,
+          "price": 13.9,
+          "available": true
+        },
+        {
+          "id": "H14",
+          "name": "Wok Ente",
+          "allergens": "AFNR",
+          "spicy": 0,
+          "vegetarian": false,
+          "price": 14.5,
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "ramen",
+      "title": "Ramen Suppe",
+      "note": "Wahlweise mit hausgemachten Ramen oder Pho-Nudeln. 1 € Aufpreis für ein Spiegelei.",
+      "items": [
+        {
+          "id": "01",
+          "name": "Hausgeschmortes Rind",
+          "allergens": "ACFN",
+          "spicy": 0,
+          "vegetarian": false,
+          "price": 12.9,
+          "available": true
+        },
+        {
+          "id": "02",
+          "name": "Hühnerstreifen",
+          "allergens": "ACFN",
+          "spicy": 0,
+          "vegetarian": false,
+          "price": 11.9,
+          "available": true
+        },
+        {
+          "id": "03",
+          "name": "Hausgeschmorter Tofu",
+          "allergens": "AFN",
+          "spicy": 0,
+          "vegetarian": false,
+          "price": 9.9,
+          "available": true
+        },
+        {
+          "id": "04",
+          "name": "Gegrillte Garnelen",
+          "allergens": "ABCFN",
+          "spicy": 0,
+          "vegetarian": false,
+          "price": 12.9,
+          "available": true
+        },
+        {
+          "id": "05",
+          "name": "Knusprige Ente",
+          "allergens": "ACFN",
+          "spicy": 0,
+          "vegetarian": false,
+          "price": 12.9,
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "bento",
+      "title": "Bento Box",
+      "note": "Alle Bentos mit Mini-Frühlingsrolle, Salat, 2 Sushi, 3 Maki und Reis (außer B1).",
+      "items": [
+        {
+          "id": "B1",
+          "name": "Tofu Bento",
+          "allergens": "ADFN",
+          "spicy": 0,
+          "vegetarian": false,
+          "description": "Mit 6 Stk. Avocado Maki",
+          "price": 12.9,
+          "available": true
+        },
+        {
+          "id": "B2",
+          "name": "Knuspriges Huhn Bento",
+          "allergens": "ADN",
+          "spicy": 0,
+          "vegetarian": false,
+          "price": 12.9,
+          "available": true
+        },
+        {
+          "id": "B3",
+          "name": "Hühnerfilet Bento",
+          "allergens": "ADFNR",
+          "spicy": 0,
+          "vegetarian": false,
+          "price": 12.9,
+          "available": true
+        },
+        {
+          "id": "B4",
+          "name": "Bulgogi Bento",
+          "allergens": "ADFNR",
+          "spicy": 0,
+          "vegetarian": false,
+          "price": 12.9,
+          "available": true
+        },
+        {
+          "id": "B5",
+          "name": "Agamo Bento",
+          "allergens": "ADFR",
+          "spicy": 0,
+          "vegetarian": false,
+          "description": "Knusprige Ente",
+          "price": 12.9,
+          "available": true
+        },
+        {
+          "id": "B6",
+          "name": "Gegrillter Lachs Bento",
+          "allergens": "ADFNR",
+          "spicy": 0,
+          "vegetarian": false,
+          "price": 12.9,
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "beilagen",
+      "title": "Beilagen",
+      "note": "",
+      "items": [
+        {
+          "id": "E1",
+          "name": "Jasmin Reis",
+          "allergens": "",
+          "spicy": 0,
+          "vegetarian": false,
+          "price": 3.5,
+          "available": true
+        },
+        {
+          "id": "E2",
+          "name": "Sushi Reis",
+          "allergens": "",
+          "spicy": 0,
+          "vegetarian": false,
+          "price": 5.5,
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "special-rolls",
+      "title": "Special Rolls",
+      "note": "Alle Rolls mit 8 Stück.",
+      "items": [
+        {
+          "id": "PR",
+          "name": "Philadelphia Roll",
+          "allergens": "DGN",
+          "spicy": 0,
+          "vegetarian": false,
+          "description": "Mit Lachs, Avocado und Philadelphia",
+          "price": 10.9,
+          "available": true
+        },
+        {
+          "id": "AR",
+          "name": "Agamo Roll",
+          "allergens": "ACFN",
+          "spicy": 0,
+          "vegetarian": false,
+          "description": "Mit Ente, Avocado, Gurken, Philadelphia und Teriyaki Sauce",
+          "price": 12.9,
+          "available": true
+        },
+        {
+          "id": "SR",
+          "name": "Sakura Roll",
+          "allergens": "DN",
+          "spicy": 0,
+          "vegetarian": false,
+          "description": "Mit Avocado und Thunfisch und Lachs",
+          "price": 12.9,
+          "available": true
+        },
+        {
+          "id": "KR",
+          "name": "Kaviar Roll",
+          "allergens": "DN",
+          "spicy": 0,
+          "vegetarian": false,
+          "description": "Mit Lachs, Thunfisch, Avocado und Tobico",
+          "price": 10.9,
+          "available": true
+        },
+        {
+          "id": "DR",
+          "name": "Dragon Roll",
+          "allergens": "ABDFN",
+          "spicy": 1,
+          "vegetarian": false,
+          "description": "Tempura Garnelen, Avocado, Lachs, Teriyaki und Spicy Mayo Sauce",
+          "price": 13.9,
+          "available": true
+        },
+        {
+          "id": "SSR",
+          "name": "Spicy Sakura Roll",
+          "allergens": "BCDGN",
+          "spicy": 1,
+          "vegetarian": false,
+          "description": "Mit Tempura Garnelen, Philadelphia, Lachs, Thunfisch und Spicy Mayo Sauce",
+          "price": 13.9,
+          "available": true
+        },
+        {
+          "id": "SAR",
+          "name": "Sake Avocado Roll",
+          "allergens": "DN",
+          "spicy": 0,
+          "vegetarian": false,
+          "description": "Mit Lachs, Avocado",
+          "price": 10.9,
+          "available": true
+        },
+        {
+          "id": "VR",
+          "name": "Veggie Roll",
+          "allergens": "F",
+          "spicy": 0,
+          "vegetarian": false,
+          "description": "Mit Inari Tofu, Avocado, Gurke, Oshinko",
+          "price": 9.9,
+          "available": true
+        },
+        {
+          "id": "SCR",
+          "name": "Sake California Roll",
+          "allergens": "BDN",
+          "spicy": 0,
+          "vegetarian": false,
+          "description": "Mit Surimi, Avocado, Ebi, Lachs",
+          "price": 10.9,
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "sushi",
+      "title": "Sushi & Sashimi",
+      "note": "",
+      "items": [
+        {
+          "id": "S1",
+          "name": "Mix Sushi Set",
+          "allergens": "BDFN",
+          "spicy": 0,
+          "vegetarian": false,
+          "options": [
+            {
+              "label": "Klein (6 Sushi, 3 Maki)",
+              "price": 8.9
+            },
+            {
+              "label": "Mittel (8 Sushi, 3 Maki)",
+              "price": 10.9
+            },
+            {
+              "label": "Groß (10 Sushi, 3 Maki)",
+              "price": 12.9
+            }
+          ],
+          "available": true
+        },
+        {
+          "id": "S2",
+          "name": "Lachs Sushi Set",
+          "allergens": "DF",
+          "spicy": 0,
+          "vegetarian": false,
+          "options": [
+            {
+              "label": "Klein (6 Sushi, 3 Maki)",
+              "price": 8.9
+            },
+            {
+              "label": "Mittel (8 Sushi, 3 Maki)",
+              "price": 10.9
+            },
+            {
+              "label": "Groß (10 Sushi, 3 Maki)",
+              "price": 12.9
+            }
+          ],
+          "available": true
+        },
+        {
+          "id": "S3",
+          "name": "Veggie Sushi Set",
+          "allergens": "FN",
+          "spicy": 0,
+          "vegetarian": false,
+          "options": [
+            {
+              "label": "Klein (6 Sushi, 3 Maki)",
+              "price": 8.9
+            },
+            {
+              "label": "Mittel (8 Sushi, 3 Maki)",
+              "price": 10.9
+            },
+            {
+              "label": "Groß (10 Sushi, 3 Maki)",
+              "price": 12.9
+            }
+          ],
+          "available": true
+        },
+        {
+          "id": "S4",
+          "name": "Thunfisch Sushi",
+          "allergens": "D",
+          "spicy": 0,
+          "vegetarian": false,
+          "unit": "6 Sushi + 3 Maki",
+          "price": 9.9,
+          "available": true
+        },
+        {
+          "id": "S5",
+          "name": "Ebi Sushi",
+          "allergens": "B",
+          "spicy": 0,
+          "vegetarian": false,
+          "unit": "6 Sushi + 3 Maki",
+          "price": 8.9,
+          "available": true
+        },
+        {
+          "id": "S6",
+          "name": "Sashimi",
+          "allergens": "D",
+          "spicy": 0,
+          "vegetarian": false,
+          "options": [
+            {
+              "label": "6 Scheiben",
+              "price": 8.9
+            },
+            {
+              "label": "12 Scheiben",
+              "price": 16.9
+            }
+          ],
+          "available": true
+        },
+        {
+          "id": "S7",
+          "name": "Lady’s Teller",
+          "allergens": "BDFN",
+          "spicy": 0,
+          "vegetarian": false,
+          "price": 18.9,
+          "available": true
+        },
+        {
+          "id": "S8",
+          "name": "Gentlemen’s Teller",
+          "allergens": "BDFN",
+          "spicy": 0,
+          "vegetarian": false,
+          "price": 18.9,
+          "available": true
+        },
+        {
+          "id": "S9",
+          "name": "Sushi Spezialplatte",
+          "allergens": "BDFN",
+          "spicy": 0,
+          "vegetarian": false,
+          "price": 36.6,
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "maki",
+      "title": "Maki",
+      "note": "",
+      "items": [
+        {
+          "id": "M1",
+          "name": "Lachs Maki",
+          "allergens": "DFN",
+          "spicy": 0,
+          "vegetarian": false,
+          "unit": "8 Stk.",
+          "price": 3.8,
+          "available": true
+        },
+        {
+          "id": "M2",
+          "name": "Gurken Maki",
+          "allergens": "FN",
+          "spicy": 0,
+          "vegetarian": false,
+          "unit": "8 Stk.",
+          "price": 3.5,
+          "available": true
+        },
+        {
+          "id": "M3",
+          "name": "Oshinko Maki",
+          "allergens": "FN",
+          "spicy": 0,
+          "vegetarian": false,
+          "unit": "8 Stk.",
+          "price": 3.5,
+          "available": true
+        },
+        {
+          "id": "M4",
+          "name": "Avocado Maki",
+          "allergens": "FN",
+          "spicy": 0,
+          "vegetarian": false,
+          "unit": "8 Stk.",
+          "price": 4.5,
+          "available": true
+        },
+        {
+          "id": "M5",
+          "name": "Chicken Avocado Maki",
+          "allergens": "ACFN",
+          "spicy": 0,
+          "vegetarian": false,
+          "unit": "8 Stk.",
+          "price": 5.9,
+          "available": true
+        },
+        {
+          "id": "M6",
+          "name": "Ebi Tempura Maki",
+          "allergens": "BCFN",
+          "spicy": 0,
+          "vegetarian": false,
+          "unit": "8 Stk.",
+          "price": 5.9,
+          "available": true
+        },
+        {
+          "id": "M7",
+          "name": "Maki Mix",
+          "allergens": "DFN",
+          "spicy": 0,
+          "vegetarian": false,
+          "unit": "15 Stk.",
+          "price": 9.5,
+          "available": true
+        },
+        {
+          "id": "M8",
+          "name": "Futo Maki",
+          "allergens": "BFN",
+          "spicy": 0,
+          "vegetarian": false,
+          "unit": "5 Stk.",
+          "price": 4.9,
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "poke-bowl",
+      "title": "Poke Bowl",
+      "note": "Poke Bowl ist ein hawaiianisches Gericht, das Wurzeln in der japanischen Küche hat.",
+      "items": [
+        {
+          "id": "P1",
+          "name": "Avoka-Do-Me",
+          "allergens": "AEFNO",
+          "spicy": 0,
+          "vegetarian": true,
+          "description": "Avocado, Wakame, Gurke, Edamame, Sushi Reis, Salat, Nori, Sesam, Sesam Sauce",
+          "price": 13.9,
+          "available": true
+        },
+        {
+          "id": "P2",
+          "name": "Beef Bomb",
+          "allergens": "ADFGNO",
+          "spicy": 0,
+          "vegetarian": false,
+          "description": "Rindfleisch, Avocado, Edamame, Sushi Reis, Salat, Sesam, Sesam Sauce",
+          "price": 14.9,
+          "available": true
+        },
+        {
+          "id": "P3",
+          "name": "Salmon Bomb",
+          "allergens": "ADFGNO",
+          "spicy": 1,
+          "vegetarian": false,
+          "description": "Lachs, Edamame, Gurke, Sesam, Nori, Sushi Reis, Salat, Chillimayo Sauce",
+          "price": 14.9,
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "temaki",
+      "title": "Temaki",
+      "note": "",
+      "items": [
+        {
+          "id": "_T1",
+          "name": "Lachs Temaki",
+          "allergens": "D",
+          "spicy": 0,
+          "vegetarian": false,
+          "price": 3.9,
+          "available": true
+        },
+        {
+          "id": "_T2",
+          "name": "Beef Bomb",
+          "allergens": "D",
+          "spicy": 0,
+          "vegetarian": false,
+          "price": 3.9,
+          "available": true
+        },
+        {
+          "id": "_T3",
+          "name": "Salmon Bomb",
+          "allergens": "N",
+          "spicy": 0,
+          "vegetarian": false,
+          "price": 3.5,
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "menues",
+      "title": "Menüs",
+      "note": "Jedes Menü mit 0,33-l-Cola (zzgl. 0,25 € Pfand) und Mini-Frühlingsrollen.",
+      "items": [
+        {
+          "id": "Menü 1",
+          "name": "Nudeln mit knusprigem Huhn",
+          "allergens": "ACFNR",
+          "spicy": 0,
+          "vegetarian": false,
+          "price": 10.9,
+          "available": true
+        },
+        {
+          "id": "Menü 2",
+          "name": "Nudeln mit knuspriger Ente",
+          "allergens": "ACFNR",
+          "spicy": 0,
+          "vegetarian": false,
+          "price": 11.9,
+          "available": true
+        },
+        {
+          "id": "Menü 3",
+          "name": "Thai Tofu mit Reis",
+          "allergens": "ACFNR",
+          "spicy": 1,
+          "vegetarian": false,
+          "price": 11.9,
+          "available": true
+        },
+        {
+          "id": "Menü 4",
+          "name": "Acht Schätze mit Reis",
+          "allergens": "AEFNR",
+          "spicy": 1,
+          "vegetarian": false,
+          "price": 11.9,
+          "available": true
+        },
+        {
+          "id": "Menü 5",
+          "name": "Chop Seuy Chicken mit Reis",
+          "allergens": "ACFNR",
+          "spicy": 0,
+          "vegetarian": false,
+          "price": 11.9,
+          "available": true
+        },
+        {
+          "id": "Menü 6",
+          "name": "Gemischte Maki",
+          "allergens": "ABCDFNR",
+          "spicy": 0,
+          "vegetarian": false,
+          "unit": "15 Stk.",
+          "price": 12.9,
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "nachspeisen",
+      "title": "Nachspeisen",
+      "note": "",
+      "items": [
+        {
+          "id": "D1",
+          "name": "Sesambällchen",
+          "allergens": "N",
+          "spicy": 0,
+          "vegetarian": false,
+          "unit": "4 Stk.",
+          "price": 5.5,
+          "available": true
+        },
+        {
+          "id": "D2",
+          "name": "Pudding",
+          "allergens": "G",
+          "spicy": 0,
+          "vegetarian": false,
+          "unit": "2 Stk.",
+          "price": 3.5,
+          "available": true
+        },
+        {
+          "id": "D3",
+          "name": "Mochi",
+          "allergens": "E",
+          "spicy": 0,
+          "vegetarian": false,
+          "unit": "1 Stk.",
+          "price": 2.5,
+          "available": true
+        },
+        {
+          "id": "D4",
+          "name": "Gebackene Bananen",
+          "allergens": "A",
+          "spicy": 0,
+          "vegetarian": false,
+          "unit": "5 Stk.",
+          "price": 4.5,
+          "available": true
+        }
+      ]
+    }
+  ]
+}
