@@ -1,0 +1,1070 @@
+{
+ "width": 1000,
+ "height": 750,
+ "dishes": [
+  {
+   "id": "_RN1",
+   "name": "Mit Gemüse",
+   "category": "Reis / Nudelbox",
+   "photos": [
+    {
+     "file": "reis-nudelbox-rn1-reis",
+     "label": "Reis"
+    },
+    {
+     "file": "reis-nudelbox-rn1-nudeln",
+     "label": "Nudeln"
+    },
+    {
+     "file": "reis-nudelbox-rn1-eierreis",
+     "label": "Eierreis"
+    }
+   ]
+  },
+  {
+   "id": "_RN2",
+   "name": "Mit Tofu",
+   "category": "Reis / Nudelbox",
+   "photos": [
+    {
+     "file": "reis-nudelbox-rn2-reis",
+     "label": "Reis"
+    },
+    {
+     "file": "reis-nudelbox-rn2-nudeln",
+     "label": "Nudeln"
+    },
+    {
+     "file": "reis-nudelbox-rn2-eierreis",
+     "label": "Eierreis"
+    }
+   ]
+  },
+  {
+   "id": "_RN3",
+   "name": "Mit gegrilltem Huhn",
+   "category": "Reis / Nudelbox",
+   "photos": [
+    {
+     "file": "reis-nudelbox-rn3-reis",
+     "label": "Reis"
+    },
+    {
+     "file": "reis-nudelbox-rn3-nudeln",
+     "label": "Nudeln"
+    },
+    {
+     "file": "reis-nudelbox-rn3-eierreis",
+     "label": "Eierreis"
+    }
+   ]
+  },
+  {
+   "id": "_RN4",
+   "name": "Mit knusprigem Huhn",
+   "category": "Reis / Nudelbox",
+   "photos": [
+    {
+     "file": "reis-nudelbox-rn4-reis",
+     "label": "Reis"
+    },
+    {
+     "file": "reis-nudelbox-rn4-nudeln",
+     "label": "Nudeln"
+    },
+    {
+     "file": "reis-nudelbox-rn4-eierreis",
+     "label": "Eierreis"
+    }
+   ]
+  },
+  {
+   "id": "_RN5",
+   "name": "Mit knuspriger Ente",
+   "category": "Reis / Nudelbox",
+   "photos": [
+    {
+     "file": "reis-nudelbox-rn5-reis",
+     "label": "Reis"
+    },
+    {
+     "file": "reis-nudelbox-rn5-nudeln",
+     "label": "Nudeln"
+    },
+    {
+     "file": "reis-nudelbox-rn5-eierreis",
+     "label": "Eierreis"
+    }
+   ]
+  },
+  {
+   "id": "_RN6",
+   "name": "Mit Garnelen",
+   "category": "Reis / Nudelbox",
+   "photos": [
+    {
+     "file": "reis-nudelbox-rn6-reis",
+     "label": "Reis"
+    },
+    {
+     "file": "reis-nudelbox-rn6-nudeln",
+     "label": "Nudeln"
+    },
+    {
+     "file": "reis-nudelbox-rn6-eierreis",
+     "label": "Eierreis"
+    }
+   ]
+  },
+  {
+   "id": "_RN7",
+   "name": "Mit Rindfleisch",
+   "category": "Reis / Nudelbox",
+   "photos": [
+    {
+     "file": "reis-nudelbox-rn7-reis",
+     "label": "Reis"
+    },
+    {
+     "file": "reis-nudelbox-rn7-nudeln",
+     "label": "Nudeln"
+    },
+    {
+     "file": "reis-nudelbox-rn7-eierreis",
+     "label": "Eierreis"
+    }
+   ]
+  },
+  {
+   "id": "_RN8",
+   "name": "Mit Lachs",
+   "category": "Reis / Nudelbox",
+   "photos": [
+    {
+     "file": "reis-nudelbox-rn8-reis",
+     "label": "Reis"
+    },
+    {
+     "file": "reis-nudelbox-rn8-nudeln",
+     "label": "Nudeln"
+    },
+    {
+     "file": "reis-nudelbox-rn8-eierreis",
+     "label": "Eierreis"
+    }
+   ]
+  },
+  {
+   "id": "V1",
+   "name": "Mini Frühlingsrolle",
+   "category": "Vorspeise",
+   "photos": [
+    {
+     "file": "vorspeise-v1",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "V2",
+   "name": "Gebackene Gyoza",
+   "category": "Vorspeise",
+   "photos": [
+    {
+     "file": "vorspeise-v2",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "V3",
+   "name": "Tempura Garnelen",
+   "category": "Vorspeise",
+   "photos": [
+    {
+     "file": "vorspeise-v3",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "V4",
+   "name": "Edamame",
+   "category": "Vorspeise",
+   "photos": [
+    {
+     "file": "vorspeise-v4",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "V5",
+   "name": "Popcorn Chicken",
+   "category": "Vorspeise",
+   "photos": [
+    {
+     "file": "vorspeise-v5",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "V6",
+   "name": "Yaki Tori",
+   "category": "Vorspeise",
+   "photos": [
+    {
+     "file": "vorspeise-v6",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "V7",
+   "name": "Tako Yaki",
+   "category": "Vorspeise",
+   "photos": [
+    {
+     "file": "vorspeise-v7",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "V8",
+   "name": "Hummerchips",
+   "category": "Vorspeise",
+   "photos": [
+    {
+     "file": "vorspeise-v8",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "V15",
+   "name": "Miso Suppe",
+   "category": "Suppe",
+   "photos": [
+    {
+     "file": "suppe-v15",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "V16",
+   "name": "Pikante Suppe",
+   "category": "Suppe",
+   "photos": [
+    {
+     "file": "suppe-v16",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "V17",
+   "name": "Tom Yam Suppe",
+   "category": "Suppe",
+   "photos": [
+    {
+     "file": "suppe-v17",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "V9",
+   "name": "Wakame",
+   "category": "Salat",
+   "photos": [
+    {
+     "file": "salat-v9",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "V10",
+   "name": "Pikanter Salat",
+   "category": "Salat",
+   "photos": [
+    {
+     "file": "salat-v10",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "V11",
+   "name": "Frischer Gurkensalat",
+   "category": "Salat",
+   "photos": [
+    {
+     "file": "salat-v11",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "V12",
+   "name": "Avocado Salat",
+   "category": "Salat",
+   "photos": [
+    {
+     "file": "salat-v12",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "V13",
+   "name": "Mango Salat",
+   "category": "Salat",
+   "photos": [
+    {
+     "file": "salat-v13",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "V14",
+   "name": "Grilled Chicken Salat",
+   "category": "Salat",
+   "photos": [
+    {
+     "file": "salat-v14",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "H1",
+   "name": "Wok Tofu",
+   "category": "Hauptspeise",
+   "photos": [
+    {
+     "file": "hauptspeise-h1",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "name": "Red Curry Tofu",
+   "category": "Hauptspeise",
+   "photos": [
+    {
+     "file": "hauptspeise-h2",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "name": "Wok Chicken",
+   "category": "Hauptspeise",
+   "photos": [
+    {
+     "file": "hauptspeise-h3",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "name": "Red Curry Chicken",
+   "category": "Hauptspeise",
+   "photos": [
+    {
+     "file": "hauptspeise-h4",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "name": "Wok Garnelen",
+   "category": "Hauptspeise",
+   "photos": [
+    {
+     "file": "hauptspeise-h5",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "H6",
+   "name": "Red Curry Garnelen",
+   "category": "Hauptspeise",
+   "photos": [
+    {
+     "file": "hauptspeise-h6",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "H7",
+   "name": "Korean Chicken",
+   "category": "Hauptspeise",
+   "photos": [
+    {
+     "file": "hauptspeise-h7",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "H8",
+   "name": "Sichuan Chicken",
+   "category": "Hauptspeise",
+   "photos": [
+    {
+     "file": "hauptspeise-h8",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "H9",
+   "name": "Acht Schätze",
+   "category": "Hauptspeise",
+   "photos": [
+    {
+     "file": "hauptspeise-h9",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "H10",
+   "name": "Chilli Beef",
+   "category": "Hauptspeise",
+   "photos": [
+    {
+     "file": "hauptspeise-h10",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "H11",
+   "name": "Gan Bian Chicken",
+   "category": "Hauptspeise",
+   "photos": [
+    {
+     "file": "hauptspeise-h11",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "H12",
+   "name": "Chilli Chicken",
+   "category": "Hauptspeise",
+   "photos": [
+    {
+     "file": "hauptspeise-h12",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "H13",
+   "name": "Wok Lachs",
+   "category": "Hauptspeise",
+   "photos": [
+    {
+     "file": "hauptspeise-h13",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "H14",
+   "name": "Wok Ente",
+   "category": "Hauptspeise",
+   "photos": [
+    {
+     "file": "hauptspeise-h14",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "01",
+   "name": "Hausgeschmortes Rind",
+   "category": "Ramen Suppe",
+   "photos": [
+    {
+     "file": "ramen-01",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "name": "Hühnerstreifen",
+   "category": "Ramen Suppe",
+   "photos": [
+    {
+     "file": "ramen-02",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "name": "Hausgeschmorter Tofu",
+   "category": "Ramen Suppe",
+   "photos": [
+    {
+     "file": "ramen-03",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "name": "Gegrillte Garnelen",
+   "category": "Ramen Suppe",
+   "photos": [
+    {
+     "file": "ramen-04",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "05",
+   "name": "Knusprige Ente",
+   "category": "Ramen Suppe",
+   "photos": [
+    {
+     "file": "ramen-05",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "B1",
+   "name": "Tofu Bento",
+   "category": "Bento Box",
+   "photos": [
+    {
+     "file": "bento-b1",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "B2",
+   "name": "Knuspriges Huhn Bento",
+   "category": "Bento Box",
+   "photos": [
+    {
+     "file": "bento-b2",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "B3",
+   "name": "Hühnerfilet Bento",
+   "category": "Bento Box",
+   "photos": [
+    {
+     "file": "bento-b3",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "B4",
+   "name": "Bulgogi Bento",
+   "category": "Bento Box",
+   "photos": [
+    {
+     "file": "bento-b4",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "B5",
+   "name": "Agamo Bento",
+   "category": "Bento Box",
+   "photos": [
+    {
+     "file": "bento-b5",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "B6",
+   "name": "Gegrillter Lachs Bento",
+   "category": "Bento Box",
+   "photos": [
+    {
+     "file": "bento-b6",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "PR",
+   "name": "Philadelphia Roll",
+   "category": "Special Rolls",
+   "photos": [
+    {
+     "file": "special-rolls-pr",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "AR",
+   "name": "Agamo Roll",
+   "category": "Special Rolls",
+   "photos": [
+    {
+     "file": "special-rolls-ar",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "SR",
+   "name": "Sakura Roll",
+   "category": "Special Rolls",
+   "photos": [
+    {
+     "file": "special-rolls-sr",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "KR",
+   "name": "Kaviar Roll",
+   "category": "Special Rolls",
+   "photos": [
+    {
+     "file": "special-rolls-kr",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "DR",
+   "name": "Dragon Roll",
+   "category": "Special Rolls",
+   "photos": [
+    {
+     "file": "special-rolls-dr",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "SSR",
+   "name": "Spicy Sakura Roll",
+   "category": "Special Rolls",
+   "photos": [
+    {
+     "file": "special-rolls-ssr",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "SAR",
+   "name": "Sake Avocado Roll",
+   "category": "Special Rolls",
+   "photos": [
+    {
+     "file": "special-rolls-sar",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "VR",
+   "name": "Veggie Roll",
+   "category": "Special Rolls",
+   "photos": [
+    {
+     "file": "special-rolls-vr",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "SCR",
+   "name": "Sake California Roll",
+   "category": "Special Rolls",
+   "photos": [
+    {
+     "file": "special-rolls-scr",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "S1",
+   "name": "Mix Sushi Set",
+   "category": "Sushi & Sashimi",
+   "photos": [
+    {
+     "file": "sushi-s1-klein",
+     "label": "Klein"
+    },
+    {
+     "file": "sushi-s1-mittel",
+     "label": "Mittel"
+    },
+    {
+     "file": "sushi-s1-gross",
+     "label": "Groß"
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "name": "Lachs Sushi Set",
+   "category": "Sushi & Sashimi",
+   "photos": [
+    {
+     "file": "sushi-s2-klein",
+     "label": "Klein"
+    },
+    {
+     "file": "sushi-s2-mittel",
+     "label": "Mittel"
+    },
+    {
+     "file": "sushi-s2-gross",
+     "label": "Groß"
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "name": "Veggie Sushi Set",
+   "category": "Sushi & Sashimi",
+   "photos": [
+    {
+     "file": "sushi-s3",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "name": "Thunfisch Sushi",
+   "category": "Sushi & Sashimi",
+   "photos": [
+    {
+     "file": "sushi-s4",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "name": "Ebi Sushi",
+   "category": "Sushi & Sashimi",
+   "photos": [
+    {
+     "file": "sushi-s5",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "name": "Sashimi",
+   "category": "Sushi & Sashimi",
+   "photos": [
+    {
+     "file": "sushi-s6-6-scheiben",
+     "label": "6 Scheiben"
+    },
+    {
+     "file": "sushi-s6-12-scheiben",
+     "label": "12 Scheiben"
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "name": "Lady’s Teller",
+   "category": "Sushi & Sashimi",
+   "photos": [
+    {
+     "file": "sushi-s7",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "name": "Gentlemen’s Teller",
+   "category": "Sushi & Sashimi",
+   "photos": [
+    {
+     "file": "sushi-s8",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "name": "Sushi Spezialplatte",
+   "category": "Sushi & Sashimi",
+   "photos": [
+    {
+     "file": "sushi-s9",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "M1",
+   "name": "Lachs Maki",
+   "category": "Maki",
+   "photos": [
+    {
+     "file": "maki-m1",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "M2",
+   "name": "Gurken Maki",
+   "category": "Maki",
+   "photos": [
+    {
+     "file": "maki-m2",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "M3",
+   "name": "Oshinko Maki",
+   "category": "Maki",
+   "photos": [
+    {
+     "file": "maki-m3",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "M4",
+   "name": "Avocado Maki",
+   "category": "Maki",
+   "photos": [
+    {
+     "file": "maki-m4",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "M5",
+   "name": "Chicken Avocado Maki",
+   "category": "Maki",
+   "photos": [
+    {
+     "file": "maki-m5",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "M6",
+   "name": "Ebi Tempura Maki",
+   "category": "Maki",
+   "photos": [
+    {
+     "file": "maki-m6",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "M7",
+   "name": "Maki Mix",
+   "category": "Maki",
+   "photos": [
+    {
+     "file": "maki-m7",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "M8",
+   "name": "Futo Maki",
+   "category": "Maki",
+   "photos": [
+    {
+     "file": "maki-m8",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "P1",
+   "name": "Avoka-Do-Me",
+   "category": "Poke Bowl",
+   "photos": [
+    {
+     "file": "poke-bowl-p1",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "P2",
+   "name": "Beef Bomb",
+   "category": "Poke Bowl",
+   "photos": [
+    {
+     "file": "poke-bowl-p2",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "P3",
+   "name": "Salmon Bomb",
+   "category": "Poke Bowl",
+   "photos": [
+    {
+     "file": "poke-bowl-p3",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "_T1",
+   "name": "Lachs Temaki",
+   "category": "Temaki",
+   "photos": [
+    {
+     "file": "temaki-t1",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "Menü 1",
+   "name": "Nudeln mit knusprigem Huhn",
+   "category": "Menüs",
+   "photos": [
+    {
+     "file": "menues-menue-1",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "Menü 2",
+   "name": "Nudeln mit knuspriger Ente",
+   "category": "Menüs",
+   "photos": [
+    {
+     "file": "menues-menue-2",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "Menü 3",
+   "name": "Thai Tofu mit Reis",
+   "category": "Menüs",
+   "photos": [
+    {
+     "file": "menues-menue-3",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "Menü 4",
+   "name": "Acht Schätze mit Reis",
+   "category": "Menüs",
+   "photos": [
+    {
+     "file": "menues-menue-4",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "Menü 5",
+   "name": "Chop Seuy Chicken mit Reis",
+   "category": "Menüs",
+   "photos": [
+    {
+     "file": "menues-menue-5",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "Menü 6",
+   "name": "Gemischte Maki",
+   "category": "Menüs",
+   "photos": [
+    {
+     "file": "menues-menue-6",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "D1",
+   "name": "Sesambällchen",
+   "category": "Nachspeisen",
+   "photos": [
+    {
+     "file": "nachspeisen-d1",
+     "label": ""
+    }
+   ]
+  },
+  {
+   "id": "D3",
+   "name": "Mochi",
+   "category": "Nachspeisen",
+   "photos": [
+    {
+     "file": "nachspeisen-d3-erdnuss",
+     "label": "Erdnuss"
+    },
+    {
+     "file": "nachspeisen-d3-rote-bohne",
+     "label": "Rote Bohne"
+    },
+    {
+     "file": "nachspeisen-d3-sesam",
+     "label": "Sesam"
+    },
+    {
+     "file": "nachspeisen-d3-gemischt",
+     "label": "Gemischt"
+    }
+   ]
+  }
+ ]
+}

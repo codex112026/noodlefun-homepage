@@ -32,3 +32,61 @@ document.querySelectorAll("[data-external-placeholder]").forEach(a=>a.addEventLi
     sec.hidden=false;
   }).catch(function(){});
 })();
+
+// Fotos zu den Gerichten: nur die in data/photo-visibility.json freigegebenen (im TV-Backend einstellbar).
+(function () {
+  if (!window.fetch || !document.querySelector(".menu-item[data-id]")) return;
+  var BASE = "assets/dishes/", LBL_OF = function (d, i) { return d.photos[i].label; };
+  function el(t, c, x) { var e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; }
+  function get(u, nc) { return fetch(u, nc ? { cache: "no-cache" } : undefined).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }); }
+  Promise.all([get("data/photos.json"), get("data/photo-visibility.json", true)]).then(function (r) {
+    var cat = r[0], vis = r[1];
+    if (!cat || !vis || !Array.isArray(cat.dishes) || !Array.isArray(vis.show)) return;
+    var show = {}, byId = {}, dlg = null, cur = null, idx = 0, opener = null;
+    vis.show.forEach(function (id) { show[id] = 1; });
+    cat.dishes.forEach(function (d) { byId[d.id] = d; });
+    var canDialog = typeof HTMLDialogElement === "function";
+    function src(d, i) { return BASE + d.photos[i].file + ".webp"; }
+    function render() {
+      var d = cur, p = d.photos[idx], multi = d.photos.length > 1;
+      dlg.querySelector("img").src = src(d, idx); dlg.querySelector("img").alt = d.name + (p.label ? " (" + p.label + ")" : "");
+      dlg.querySelector(".lb-title").textContent = d.name;
+      dlg.querySelector(".lb-sub").textContent = (p.label ? p.label + (multi ? " · " + (idx + 1) + "/" + d.photos.length : "") + " · " : "") + "Abbildung ähnlich, Serviervorschlag";
+      dlg.querySelectorAll(".lb-nav").forEach(function (b) { b.hidden = !multi; });
+      if (multi) { var n = (idx + 1) % d.photos.length, pre = new Image(); pre.src = src(d, n); }
+    }
+    function step(k) { if (cur.photos.length > 1) { idx = (idx + k + cur.photos.length) % cur.photos.length; render(); } }
+    function build() {
+      dlg = el("dialog", "lightbox"); dlg.setAttribute("aria-label", "Foto vergrößert");
+      var fig = el("figure"), img = new Image(), cap = el("figcaption");
+      cap.appendChild(el("strong", "lb-title")); cap.appendChild(el("span", "lb-sub"));
+      fig.appendChild(img); fig.appendChild(cap);
+      var close = el("button", "lb-close", "\u2715"); close.type = "button"; close.setAttribute("aria-label", "Schließen");
+      var prev = el("button", "lb-nav lb-prev", "\u2039"), next = el("button", "lb-nav lb-next", "\u203A");
+      prev.type = next.type = "button"; prev.setAttribute("aria-label", "Vorheriges Foto"); next.setAttribute("aria-label", "Nächstes Foto");
+      close.onclick = function () { dlg.close(); }; prev.onclick = function () { step(-1); }; next.onclick = function () { step(1); };
+      dlg.appendChild(close); dlg.appendChild(prev); dlg.appendChild(next); dlg.appendChild(fig);
+      dlg.addEventListener("click", function (e) { if (e.target === dlg || e.target === fig) dlg.close(); });
+      dlg.addEventListener("close", function () { document.documentElement.classList.remove("lb-open"); if (opener) opener.focus(); });
+      dlg.addEventListener("keydown", function (e) { if (e.key === "ArrowLeft") step(-1); else if (e.key === "ArrowRight") step(1); });
+      var x0 = null; dlg.addEventListener("touchstart", function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+      dlg.addEventListener("touchend", function (e) { if (x0 == null) return; var dx = e.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(dx) > 50) step(dx < 0 ? 1 : -1); });
+      document.body.appendChild(dlg);
+    }
+    function open(d, btn) {
+      if (!canDialog) { window.open(src(d, 0), "_blank", "noopener"); return; }
+      if (!dlg) build();
+      cur = d; idx = 0; opener = btn; render(); document.documentElement.classList.add("lb-open"); dlg.showModal();
+    }
+    document.querySelectorAll(".menu-item[data-id]").forEach(function (li) {
+      var d = byId[li.getAttribute("data-id")];
+      if (!d || !show[d.id] || !d.photos || !d.photos.length) return;
+      var btn = el("button", "dish-photo"); btn.type = "button"; btn.setAttribute("aria-label", d.name + ": Foto vergrößern");
+      var img = new Image(); img.src = src(d, 0); img.alt = d.name; img.width = cat.width; img.height = cat.height; img.loading = "lazy"; img.decoding = "async";
+      btn.appendChild(img);
+      if (d.photos.length > 1) btn.appendChild(el("span", "photo-count", d.photos.length + " Fotos"));
+      btn.addEventListener("click", function () { open(d, btn); });
+      li.classList.add("has-photo"); li.insertBefore(btn, li.firstChild);
+    });
+  });
+})();
