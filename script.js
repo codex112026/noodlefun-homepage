@@ -90,3 +90,18 @@ document.querySelectorAll("[data-external-placeholder]").forEach(a=>a.addEventLi
     });
   });
 })();
+
+// Scroll-Buttons: nach oben / nach unten
+(function () {
+  var up = document.getElementById("to-top"), down = document.getElementById("to-bottom");
+  if (!up || !down) return;
+  var root = document.documentElement;
+  function behavior() { return window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"; }
+  function update() {
+    var y = window.pageYOffset, max = root.scrollHeight - window.innerHeight;
+    up.hidden = y < 400; down.hidden = max - y < 120;
+  }
+  up.addEventListener("click", function () { window.scrollTo({ top: 0, behavior: behavior() }); });
+  down.addEventListener("click", function () { window.scrollTo({ top: root.scrollHeight, behavior: behavior() }); });
+  window.addEventListener("scroll", update, { passive: true }); window.addEventListener("resize", update); update();
+})();
