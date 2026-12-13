@@ -23,6 +23,18 @@
       "vegetarian": false,
       "validFrom": "2026-12-13",
       "validTo": "2026-12-26"
+    },
+    {
+      "id": "e36a7cb2-fbb4-49dd-8650-1a6babb1535f",
+      "name": "Tofu mit Eierreis",
+      "description": "Mittagsangebot 14:00–18:00: 1 Getränk (0,33 l) für nur 1 € zusätzlich (Cola, Cola Zero oder Fanta, zzgl. Pfand).",
+      "price": 6,
+      "allergens": "ACF",
+      "noAllergens": false,
+      "spicy": 0,
+      "vegetarian": true,
+      "validFrom": "2026-12-13",
+      "validTo": "2026-12-26"
     }
   ]
 }
